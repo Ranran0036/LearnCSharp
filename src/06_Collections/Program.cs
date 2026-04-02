@@ -1,8 +1,6 @@
 ﻿// 第六课：集合
 // Lesson 6: Collections
 
-using System.Collections.Generic;
-
 // ===== 数组 =====
 Console.WriteLine("=== 数组 ===");
 int[] numbers = { 5, 3, 8, 1, 9, 2, 7, 4, 6 };
