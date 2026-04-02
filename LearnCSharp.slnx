@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/01_HelloWorld/01_HelloWorld.csproj" />
+    <Project Path="src/02_VariablesAndTypes/02_VariablesAndTypes.csproj" />
+    <Project Path="src/03_ControlFlow/03_ControlFlow.csproj" />
+    <Project Path="src/04_Methods/04_Methods.csproj" />
+    <Project Path="src/05_OOP/05_OOP.csproj" />
+    <Project Path="src/06_Collections/06_Collections.csproj" />
+  </Folder>
+</Solution>
